@@ -1,0 +1,50 @@
+.not-found-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  padding: 20px;
+}
+
+.not-found-img {
+  width: 225px;
+  height: 151px;
+}
+
+.not-found-heading {
+  font-family: 'Roboto';
+  color: #334155;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.not-found-description {
+  font-size: 14px;
+  font-family: 'Roboto';
+  color: #475569;
+  text-align: center;
+}
+
+.not-found-btn {
+  font-family: 'Roboto';
+  color: #ffffff;
+  background-color: #0284c7;
+  border: none;
+  border-radius: 8px;
+  padding: 8px 16px 8px 16px;
+  cursor: pointer;
+}
+
+@media screen and (min-width: 768px){
+  .not-found-img{
+    width: 448px;
+    height: 300px;
+  }
+  .not-found-heading{
+    font-size: 32px;
+  }
+  .not-found-description{
+    font-size: 20px;
+  }
+}

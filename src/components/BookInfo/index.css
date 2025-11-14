@@ -1,0 +1,157 @@
+.book-cover-img {
+  width: 235px;
+  height: 274px;
+  border-radius: 12px;
+  margin-bottom: 15px;
+}
+
+.book-top-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.book-details-container {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background-color: rgb(245, 250, 255);
+}
+
+.contactus-container {
+  background-color: rgb(245, 250, 255);
+}
+
+.book-titles {
+  font-family: 'Roboto';
+  color: #334155;
+  font-size: 24px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.book-author-name {
+  font-family: 'Roboto';
+  color: #475569;
+  font-size: 16px;
+  margin-bottom: 0;
+  text-align: center;
+}
+
+.star {
+  color: #fbbf24;
+  font-size: 16px;
+  margin-top: 16px;
+}
+
+.book-rating {
+  font-family: 'Roboto';
+  color: #334155;
+  font-size: 16px;
+  margin-bottom: 0;
+}
+
+.book-rating-container {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  width: 142px;
+}
+
+.hr-line {
+  border: 0.5px solid #94a3b8;
+  width: 100%;
+  margin: 20px 0px 20px 0px;
+}
+
+.description-container {
+  width: 100%;
+}
+
+.book-headings {
+  font-family: 'Roboto';
+  color: #334155;
+  font-size: 16px;
+}
+
+.about-description {
+  font-family: 'Roboto';
+  color: #475569;
+  font-size: 14px;
+  line-height: 20px;
+}
+
+.failure-book-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 90vh;
+  background-color: rgb(245, 250, 255);
+}
+
+.desktop-book-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.highlight-name {
+  color: #0284c7;
+  font-family: 'Roboto';
+  font-size: 16px;
+}
+
+.status-container{
+  display: flex;
+}
+
+@media screen and (min-width: 768px) {
+  .book-cover-img {
+    border-radius: 14px;
+    margin-right: 20px;
+    margin-bottom: 0;
+  }
+  .book-top-container {
+    flex-direction: row;
+    justify-content: center;
+    width: 100%;
+  }
+  .desktop-book-container {
+    align-items: flex-start;
+  }
+  .book-titles {
+    font-size: 32px;
+  }
+  .book-author-name {
+    font-size: 24px;
+  }
+  .book-rating {
+    font-size: 24px;
+  }
+  .star {
+    font-size: 24px;
+  }
+  .book-rating-container {
+    width: 220px;
+  }
+
+  .book-headings {
+    font-size: 24px;
+  }
+  .about-description {
+    font-size: 16px;
+    line-height: 28px;
+  }
+
+  .details-container {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 24px;
+    align-self: center;
+    width: 85%;
+  }
+  .highlight-name {
+    font-size: 24px;
+  }
+}

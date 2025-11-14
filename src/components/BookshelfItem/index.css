@@ -1,0 +1,72 @@
+.cover-pic {
+  height: 155px;
+  width: 133px;
+  border-radius: 8px;
+  margin-right: 20px;
+}
+
+.shelf-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.book-title {
+  font-family: 'Roboto';
+  font-size: 16px;
+  color: #334155;
+  margin-top: 0;
+}
+
+.author {
+  font-family: 'Roboto';
+  color: #475569;
+  font-size: 14px;
+  margin-bottom: 0;
+}
+
+.rating-container {
+  display: flex;
+  align-items: center;
+  padding: 0;
+}
+
+.rating {
+  font-family: 'Roboto';
+  color: #475569;
+  font-size: 12px;
+  margin-right: 10px;
+  margin-bottom: 2px;
+}
+
+.star-icon {
+  font-size: 12px;
+  color: #fbbf24;
+  margin-right: 10px;
+  margin-top: 5px;
+}
+
+.highlight {
+  color: #0284c7;
+}
+
+.message {
+  font-family: 'Roboto';
+  color: #475569;
+  font-size: 16px;
+  text-align: center;
+}
+
+.shelf-link-item {
+  text-decoration: none;
+  margin-bottom: 20px;
+}
+
+@media screen and (min-width: 768px) {
+  .shelf-item {
+    width: 400px;
+  }
+  .shelf-link-item {
+    height: 155px;
+  }
+}
