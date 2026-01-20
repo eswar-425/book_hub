@@ -78,22 +78,22 @@ const Home = () => {
   const onClickRetry = () => getTopRatedBooks()
 
   const renderLoader = () => (
-    <div className='loader-container' testid='loader'>
-      <Loader type='TailSpin' color='#0284C7' height={50} width={50} />
+    <div className="loader-container" testid="loader">
+      <Loader type="TailSpin" color="#0284C7" height={50} width={50} />
     </div>
   )
 
   const renderSucces = () => (
-    <div className='slider-container'>
-      <div className='heading-container'>
-        <h1 className='rated-heading'>Top Rated Books</h1>
-        <Link to='/shelf'>
-          <button type='button' className='desktop-find-btn'>
+    <div className="slider-container">
+      <div className="heading-container">
+        <h1 className="rated-heading">Top Rated Books</h1>
+        <Link to="/shelf">
+          <button type="button" className="desktop-find-btn">
             Find Books
           </button>
         </Link>
       </div>
-      <div className='slick-container'>
+      <div className="slick-container">
         <Slider {...settings}>
           {dataList.map(each => (
             <BookItem key={each.id} itemDetails={each} />
@@ -104,24 +104,24 @@ const Home = () => {
   )
 
   const renderFailure = () => (
-    <div className='failure-container'>
-      <div className='heading-container'>
-        <h1 className='rated-heading'>Top Rated Books</h1>
-        <Link to='/shelf'>
-          <button type='button' className='desktop-find-btn'>
+    <div className="failure-container">
+      <div className="heading-container">
+        <h1 className="rated-heading">Top Rated Books</h1>
+        <Link to="/shelf">
+          <button type="button" className="desktop-find-btn">
             Find Books
           </button>
         </Link>
       </div>
       <img
-        src='https://res.cloudinary.com/dlpwyoo1e/image/upload/v1762768028/Group_7522_eaykwg.png'
-        alt='failure view'
-        className='failure-img'
+        src="https://res.cloudinary.com/dlpwyoo1e/image/upload/v1762768028/Group_7522_eaykwg.png"
+        alt="failure view"
+        className="failure-img"
       />
-      <p className='failure-description'>
+      <p className="failure-description">
         Something went wrong. Please try again
       </p>
-      <button type='button' className='failure-btn' onClick={onClickRetry}>
+      <button type="button" className="failure-btn" onClick={onClickRetry}>
         Try Again
       </button>
     </div>
@@ -144,29 +144,29 @@ const Home = () => {
   return (
     <>
       <Header />
-      <div className='home-page'>
-        <div className='home-container'>
-          <h1 className='main-heading'>Find Your Next Favorite Books?</h1>
-          <p className='description'>
+      <div className="home-page">
+        <div className="home-container">
+          <h1 className="main-heading">Find Your Next Favorite Books?</h1>
+          <p className="description">
             You are in the right place. Tell us what titles or genres you have
             enjoyed in the past, and we will give you surprisingly insightful
             recommendations.
           </p>
-          <Link to='/shelf'>
-            <button type='button' className='find-btn'>
+          <Link to="/shelf">
+            <button type="button" className="find-btn">
               Find Books
             </button>
           </Link>
         </div>
         {renderSelected()}
-        <div className='contactus-container'>
-          <div className='logos-container'>
-            <FaGoogle className='icon' />
-            <FaTwitter className='icon' />
-            <FaInstagram className='icon' />
-            <FaYoutube className='icon' />
+        <div className="contactus-container">
+          <div className="logos-container">
+            <FaGoogle className="icon" />
+            <FaTwitter className="icon" />
+            <FaInstagram className="icon" />
+            <FaYoutube className="icon" />
           </div>
-          <p className='contact'>Contact Us</p>
+          <p className="contact">Contact Us</p>
         </div>
       </div>
     </>
