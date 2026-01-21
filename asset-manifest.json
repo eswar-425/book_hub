@@ -1,18 +1,18 @@
 {
   "files": {
-    "main.css": "/book_hub/static/css/main.32bcb5c8.chunk.css",
-    "main.js": "/book_hub/static/js/main.9011f28f.chunk.js",
-    "main.js.map": "/book_hub/static/js/main.9011f28f.chunk.js.map",
-    "runtime-main.js": "/book_hub/static/js/runtime-main.27efa1fd.js",
-    "runtime-main.js.map": "/book_hub/static/js/runtime-main.27efa1fd.js.map",
-    "static/js/2.2bcab8c7.chunk.js": "/book_hub/static/js/2.2bcab8c7.chunk.js",
-    "static/js/2.2bcab8c7.chunk.js.map": "/book_hub/static/js/2.2bcab8c7.chunk.js.map",
-    "index.html": "/book_hub/index.html",
-    "static/css/main.32bcb5c8.chunk.css.map": "/book_hub/static/css/main.32bcb5c8.chunk.css.map",
-    "static/js/2.2bcab8c7.chunk.js.LICENSE.txt": "/book_hub/static/js/2.2bcab8c7.chunk.js.LICENSE.txt"
+    "main.css": "/book_hub/login/static/css/main.32bcb5c8.chunk.css",
+    "main.js": "/book_hub/login/static/js/main.9011f28f.chunk.js",
+    "main.js.map": "/book_hub/login/static/js/main.9011f28f.chunk.js.map",
+    "runtime-main.js": "/book_hub/login/static/js/runtime-main.2668111f.js",
+    "runtime-main.js.map": "/book_hub/login/static/js/runtime-main.2668111f.js.map",
+    "static/js/2.2bcab8c7.chunk.js": "/book_hub/login/static/js/2.2bcab8c7.chunk.js",
+    "static/js/2.2bcab8c7.chunk.js.map": "/book_hub/login/static/js/2.2bcab8c7.chunk.js.map",
+    "index.html": "/book_hub/login/index.html",
+    "static/css/main.32bcb5c8.chunk.css.map": "/book_hub/login/static/css/main.32bcb5c8.chunk.css.map",
+    "static/js/2.2bcab8c7.chunk.js.LICENSE.txt": "/book_hub/login/static/js/2.2bcab8c7.chunk.js.LICENSE.txt"
   },
   "entrypoints": [
-    "static/js/runtime-main.27efa1fd.js",
+    "static/js/runtime-main.2668111f.js",
     "static/js/2.2bcab8c7.chunk.js",
     "static/css/main.32bcb5c8.chunk.css",
     "static/js/main.9011f28f.chunk.js"
